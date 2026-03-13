@@ -1,0 +1,7 @@
+{
+"name": "agent-verify",
+"version": "1.0.0",
+"dependencies": {
+"ethers": "^6.10.0"
+}
+}
